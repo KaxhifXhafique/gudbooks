@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gudbooks.store/sitemap.xml
